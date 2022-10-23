@@ -7,6 +7,7 @@ Documentación de la aplicación DermoApp del Grupo 12
 # Semana 2
 #### Documento del alcance (EDT) [Enlace](https://docs.google.com/document/d/1db8uLodBgT8236OziydyotTTLkWrIYCWfuW0NyI21N8/edit)
 #### Documento de estrategia de pruebas [Enlace](https://docs.google.com/document/d/1OoSuG1tZ0TRrCCzFVV3Ndrh_7N-8FSI7/edit?usp=sharing&ouid=112273552765797902614&rtpof=true&sd=true)
+#### Objetivos, restricciones y requisitos de calidad [Enlace](https://docs.google.com/presentation/d/1FrE_Zyzj8mq9pdlMWurTp-SMi5eHvTH5/edit?usp=sharing&ouid=105076526359915167825&rtpof=true&sd=true)
 #### Visión de arquitectura [Enlace](https://docs.google.com/presentation/d/1Rj0Gq1gGxj7cKkZbt4I78CEolmnAAyZA/edit?usp=sharing&ouid=112273552765797902614&rtpof=true&sd=true)
 #### Board del proyecto [Enlace](https://dermoapp-grupo12.atlassian.net/jira/software/projects/DAPP/issues)
 #### Showcase
