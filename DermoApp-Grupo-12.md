@@ -18,3 +18,4 @@ Documentación de la aplicación DermoApp del Grupo 12
 #### Documento de estrategias de prueba: [Enlace](https://docs.google.com/document/d/1OoSuG1tZ0TRrCCzFVV3Ndrh_7N-8FSI7/edit?usp=sharing&ouid=112273552765797902614&rtpof=true&sd=true)
 #### Documento de definición de frameworks y ambientes: [Enlace](https://docs.google.com/document/d/14sJYUyR2WZzKVuOOizbkRCflZ5vr2-fRYVCI058SppA/edit?usp=sharing)
 #### Board del proyecto [Enlace](https://dermoapp-grupo12.atlassian.net/jira/software/projects/DAPP/issues)
+#### Showcase
