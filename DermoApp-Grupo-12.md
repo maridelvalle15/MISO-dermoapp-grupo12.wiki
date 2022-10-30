@@ -12,3 +12,10 @@ Documentación de la aplicación DermoApp del Grupo 12
 #### Board del proyecto [Enlace](https://dermoapp-grupo12.atlassian.net/jira/software/projects/DAPP/issues)
 #### Showcase
 
+# Semana 3
+#### Hoja de trabajo con escenarios de calidad:
+#### Documento con HU y HA priorizadas:
+#### Hoja de trabajo con escenarios de calidad:
+#### Documento de estrategias de prueba:
+#### Documento de definición de frameworks y ambientes:
+#### Board del proyecto [Enlace](https://dermoapp-grupo12.atlassian.net/jira/software/projects/DAPP/issues)
