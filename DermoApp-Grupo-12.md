@@ -10,7 +10,7 @@ Documentación de la aplicación DermoApp del Grupo 12
 #### Objetivos, restricciones y requisitos de calidad [Enlace](https://docs.google.com/presentation/d/1FrE_Zyzj8mq9pdlMWurTp-SMi5eHvTH5/edit?usp=sharing&ouid=105076526359915167825&rtpof=true&sd=true)
 #### Visión de arquitectura [Enlace](https://docs.google.com/presentation/d/1Rj0Gq1gGxj7cKkZbt4I78CEolmnAAyZA/edit?usp=sharing&ouid=112273552765797902614&rtpof=true&sd=true)
 #### Board del proyecto [Enlace](https://dermoapp-grupo12.atlassian.net/jira/software/projects/DAPP/issues)
-#### Showcase
+#### Showcase [Enlace](https://uniandes.voicethread.com/myvoice/group/23621600)
 
 # Semana 3
 #### Hoja de trabajo con escenarios de calidad: [Enlace](https://docs.google.com/presentation/d/1FrE_Zyzj8mq9pdlMWurTp-SMi5eHvTH5/edit?usp=sharing&ouid=112273552765797902614&rtpof=true&sd=true)
@@ -18,4 +18,4 @@ Documentación de la aplicación DermoApp del Grupo 12
 #### Documento de estrategias de prueba: [Enlace](https://docs.google.com/document/d/1OoSuG1tZ0TRrCCzFVV3Ndrh_7N-8FSI7/edit?usp=sharing&ouid=112273552765797902614&rtpof=true&sd=true)
 #### Documento de definición de frameworks y ambientes: [Enlace](https://docs.google.com/document/d/14sJYUyR2WZzKVuOOizbkRCflZ5vr2-fRYVCI058SppA/edit?usp=sharing)
 #### Board del proyecto [Enlace](https://dermoapp-grupo12.atlassian.net/jira/software/projects/DAPP/boards/1/backlog)
-#### Showcase
+#### Showcase [Enlace](https://uniandes.voicethread.com/myvoice/group/23621600)
