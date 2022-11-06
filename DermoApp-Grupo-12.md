@@ -25,4 +25,4 @@ Documentación de la aplicación DermoApp del Grupo 12
 #### Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento: [Enlace](https://docs.google.com/presentation/d/1ZAG8vjIA2iZdLcUIN7A1c8fJi4Bn6Xqe/edit?usp=sharing&ouid=105076526359915167825&rtpof=true&sd=true)
 #### Documento de estrategias de prueba (no tuvo actualizaciones): [Enlace](https://docs.google.com/document/d/1OoSuG1tZ0TRrCCzFVV3Ndrh_7N-8FSI7/edit?usp=sharing&ouid=112273552765797902614&rtpof=true&sd=true)
 #### Board del proyecto [Enlace](https://dermoapp-grupo12.atlassian.net/jira/software/projects/DAPP/boards/1/backlog)
-#### Showcase
+#### Showcase [Enlace](https://uniandes.voicethread.com/share/21222440/)
