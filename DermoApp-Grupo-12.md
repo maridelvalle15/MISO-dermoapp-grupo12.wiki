@@ -61,3 +61,13 @@ Documentación de la aplicación DermoApp del Grupo 12
 #### Modelos de arquitectura y diseño ajustados conforme a los resultados de experimentación: [Enlace](https://docs.google.com/presentation/d/1o8LK3nETU0LqnJ_qR7tg3NXkmMRh9CRp/edit#slide=id.p1)
 #### Versión inicial del plan de trabajo Proyecto Final 2 y tablero actualizado: [Enlace](https://dermoapp-grupo12.atlassian.net/jira/software/projects/DAPP/boards/1/backlog)
 #### Video con evidencias: [Enlace](https://uniandes.voicethread.com/myvoice/thread/21336367/135021135/135021135)
+
+# Semana 8
+#### Documento final de arquitectura Proyecto I: [Enlace](https://docs.google.com/presentation/d/1W1a7kZ5vePZ8CrHZzVzpbzurO6PaQ3mV/edit?usp=sharing&ouid=105076526359915167825&rtpof=true&sd=true)
+#### Prototipo final web: [Enlace](https://www.figma.com/file/Vi3ZROkP9yhoPUWSBjTih7/Aplicativo-WEB?node-id=0%3A1)
+#### Prototipo final móvil: [Enlace](https://www.figma.com/file/fikAaJgdwj0jlLglR8qPAo/Aplicativo-m%C3%B3vil?node-id=0%3A1)
+#### Guía de usuario: [Enlace](https://docs.google.com/document/d/1w1YnUg_8Ji2k7poCJrnjngGX2wQrbw-OF_OFA17Xh3w/edit?usp=sharing)
+#### Documentación técnica: [Enlace](https://docs.google.com/document/d/1LGXZqdGzkk0xmvPE4s-te-Yc5KzDE3avakKW7M7ho1U/edit?usp=sharing)
+#### Tablero actualizado incluyendo HU por Sprint y HU detalladas para Sprint 1: [Enlace](https://dermoapp-grupo12.atlassian.net/jira/software/projects/DAPP/boards/1/backlog)
+#### Documento de lecciones aprendidas Proyecto I 
+#### Video con evidencias
