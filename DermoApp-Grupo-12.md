@@ -47,3 +47,17 @@ Documentación de la aplicación DermoApp del Grupo 12
 ##### * Enlace a Jira [Enlace](https://dermoapp-grupo12.atlassian.net/jira/software/projects/DAPP/boards/1/backlog)
 #### Video con evidencias
 ##### * Enlace [Enlace](https://uniandes.voicethread.com/myvoice/thread/21311211)
+
+# Semana 7
+#### Resultados finales de experimentación 
+##### Informe de experimentos [Enlace](https://docs.google.com/presentation/d/11pNPUzafwAa-Yf9WUTGJrQQ5AqXpBzNn/edit#slide=id.p1)
+##### Video experimento 1 [Enlace](https://drive.google.com/file/d/1EHPVgPt4ZfxPThBlxn81xOTNn1RFUTEa/view)
+##### Rama en Github para el experimento 1 [Enlace](https://github.com/maridelvalle15/MISO-dermoapp-grupo12/tree/experimento_1)
+##### Video experimento 2 [Enlace](https://drive.google.com/file/d/12NVxXeEhh2kd0NjrgVnX8kXOOpPCwqUt/view)
+##### Rama en Github para el experimento 2 [Enlace](https://github.com/maridelvalle15/MISO-dermoapp-grupo12/tree/experimento_2a)
+#### Versión final del prototipo
+##### Enlace de prototipo web [Enlace](https://www.figma.com/file/Vi3ZROkP9yhoPUWSBjTih7/Aplicativo-WEB?node-id=0%3A1)
+##### Enlace de prototipo móvil [Enlace](https://www.figma.com/file/fikAaJgdwj0jlLglR8qPAo/Aplicativo-m%C3%B3vil?node-id=0%3A1)
+#### Modelos de arquitectura y diseño ajustados conforme a los resultados de experimentación: [Enlace](https://docs.google.com/presentation/d/1o8LK3nETU0LqnJ_qR7tg3NXkmMRh9CRp/edit#slide=id.p1)
+#### Versión inicial del plan de trabajo Proyecto Final 2 y tablero actualizado: [Enlace](https://dermoapp-grupo12.atlassian.net/jira/software/projects/DAPP/boards/1/backlog)
+#### Video con evidencias: [Enlace](https://uniandes.voicethread.com/myvoice/thread/21336367/135021135/135021135)
