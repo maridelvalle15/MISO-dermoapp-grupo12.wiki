@@ -35,15 +35,15 @@ Documentación de la aplicación DermoApp del Grupo 12
 
 # Semana 6
 #### Informe de avance de la ejecución de los experimentos de arquitectura sobre validación atributos de calidad
-##### Configuración en AWS [Enlace](https://drive.google.com/file/d/1jp0dFGHIK6Trtni6aVe_ZLaG7GK9oKlh/view)
-##### Informe de avance [Enlace](https://docs.google.com/presentation/d/1ffJxsHTad1LwJVT4hncVVgH6c2moMfnB/edit#slide=id.p1)
-##### Rama en Github para el experimento 1 [Enlace](https://github.com/maridelvalle15/MISO-dermoapp-grupo12/tree/experimento_1)
-##### Rama en Github para el experimento 2 [Enlace](https://github.com/maridelvalle15/MISO-dermoapp-grupo12/tree/experimento_2)
+##### * Configuración en AWS [Enlace](https://drive.google.com/file/d/1jp0dFGHIK6Trtni6aVe_ZLaG7GK9oKlh/view)
+##### * Informe de avance [Enlace](https://docs.google.com/presentation/d/1ffJxsHTad1LwJVT4hncVVgH6c2moMfnB/edit#slide=id.p1)
+##### * Rama en Github para el experimento 1 [Enlace](https://github.com/maridelvalle15/MISO-dermoapp-grupo12/tree/experimento_1)
+##### * Rama en Github para el experimento 2 [Enlace](https://github.com/maridelvalle15/MISO-dermoapp-grupo12/tree/experimento_2)
 #### Avance del prototipo (mockup) web/móvil
-##### Enlace de prototipo web [Enlace](https://www.figma.com/file/Vi3ZROkP9yhoPUWSBjTih7/Aplicativo-WEB?node-id=0%3A1&t=UUTzbSWqqTo6K4vi-0)
-##### Enlace de prototipo móvil [Enlace](https://www.figma.com/file/fikAaJgdwj0jlLglR8qPAo/Aplicativo-m%C3%B3vil?node-id=0%3A1)
+##### * Enlace de prototipo web [Enlace](https://www.figma.com/file/Vi3ZROkP9yhoPUWSBjTih7/Aplicativo-WEB?node-id=0%3A1&t=UUTzbSWqqTo6K4vi-0)
+##### * Enlace de prototipo móvil [Enlace](https://www.figma.com/file/fikAaJgdwj0jlLglR8qPAo/Aplicativo-m%C3%B3vil?node-id=0%3A1)
 #### Actualización del documento de arquitectura: no hubo actualización.
 #### Actualización del plan de trabajo y tablero
-##### Enlace a Jira [Enlace](https://dermoapp-grupo12.atlassian.net/jira/software/projects/DAPP/boards/1/backlog)
+##### * Enlace a Jira [Enlace](https://dermoapp-grupo12.atlassian.net/jira/software/projects/DAPP/boards/1/backlog)
 #### Video con evidencias
-##### Enlace [Enlace](https://uniandes.voicethread.com/myvoice/thread/21311211)
+##### * Enlace [Enlace](https://uniandes.voicethread.com/myvoice/thread/21311211)
